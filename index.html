@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Intelligence App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Food Intelligence Analyzer</h1>
+        <p>Upload a photo of your food to get insights on its ingredients, recipe, calories, and health rating!</p>
+
+        <div class="upload-section">
+            <input type="file" id="imageUpload" accept="image/*">
+            <label for="imageUpload" class="upload-button">Choose Photo</label>
+            <button id="analyzeButton" class="cta-button" disabled>Analyze Food</button>
+        </div>
+
+        <div class="image-preview" id="imagePreview">
+            <img id="previewImage" src="" alt="Food Preview" style="display: none;">
+        </div>
+
+        <div class="results-section" id="resultsSection" style="display: none;">
+            <h2>Analysis Results</h2>
+            <div class="loading-spinner" id="loadingSpinner" style="display: none;"></div>
+
+            <div class="result-card" id="foodNameCard">
+                <h3>Detected Food:</h3>
+                <p id="foodName"></p>
+            </div>
+
+            <div class="result-card" id="calorieCard">
+                <h3>Calories:</h3>
+                <p id="calories"></p>
+            </div>
+
+            <div class="result-card" id="ingredientsCard">
+                <h3>Key Ingredients:</h3>
+                <ul id="ingredientsList"></ul>
+            </div>
+
+            <div class="result-card" id="healthRatingCard">
+                <h3>Health Rating:</h3>
+                <p id="healthRating"></p>
+                <p id="healthPercentage"></p>
+            </div>
+
+            <div class="result-card" id="recipeCard">
+                <h3>Recipe (Simplified Example):</h3>
+                <p id="recipeProcedure"></p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Powered by AI for food analysis</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
